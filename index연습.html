@@ -9,11 +9,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/gtcc-shared-design.css" />
+    <link rel="stylesheet" href="assets/css/gtcc-shared-shell.css" />
+    <link rel="stylesheet" href="assets/css/gtcc-shared-home.css" />
+    <script src="assets/js/gtcc-shared-navigation.js" defer></script>
 </head>
-<body>
+<body data-gtcc-page="home">
     <div data-include="assets/partials/header.html"></div>
 
-    <main>
+    <main><div class="gtcc-home">
+    <div class="gtcc-home-hero"><!-- home-slot:hero -->
         <section
             class="hero-slider"
             role="region"
@@ -199,7 +204,8 @@
             </div>
         </section>
 
-        <section class="quick-links" aria-label="바로가기">
+        <!-- /home-slot:hero --></div>
+    <div class="gtcc-home-quick"><!-- home-slot:quick_links --><section class="quick-links" aria-label="바로가기">
             <div class="container">
                 <a class="quick-item" href="admissions.html">
                     <span class="icon">🎓</span>
@@ -232,7 +238,8 @@
             </div>
         </section>
 
-        <section id="about" class="section about">
+        <!-- /home-slot:quick_links --></div>
+    <div class="gtcc-home-about"><!-- home-slot:about --><section id="about" class="section about">
             <div class="container split">
                 <div class="text">
                     <h2>GTCC 사이버 캠퍼스 소개</h2>
@@ -259,7 +266,8 @@
             </div>
         </section>
 
-        <section id="programs" class="section programs">
+        <!-- /home-slot:about --></div>
+    <div class="gtcc-home-programs"><!-- home-slot:programs --><section id="programs" class="section programs">
             <div class="container">
                 <div class="section-heading">
                     <h2>전공 분야</h2>
@@ -288,7 +296,8 @@
                     </article>
                 </div>
             </div>
-        </section>
+        </section><!-- /home-slot:programs --></div>
+    <div class="gtcc-home-features"><!-- home-slot:features -->
 
         <section id="admissions" class="section admissions">
             <div class="container split">
@@ -368,7 +377,8 @@
             </div>
         </section>
 
-        <section id="support" class="section support">
+        <!-- /home-slot:features --></div>
+    <div class="gtcc-home-support"><!-- home-slot:support --><section id="support" class="section support">
             <div class="container split">
                 <div>
                     <h2>학생 지원 서비스</h2>
@@ -731,7 +741,8 @@
             </div>
         </section>
 
-    </main>
+    <!-- /home-slot:support --></div>
+</div></main>
 
     <div data-include="assets/partials/footer.html"></div>
     <button type="button" class="scroll-to-top" data-scroll-top aria-label="맨 위로">
